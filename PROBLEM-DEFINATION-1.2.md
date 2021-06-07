@@ -18,6 +18,7 @@
 
 #PROBLEM DEFINATION 1.4 CONSTRAINTS
 |SI NO|CONSTRAINTS|
+|------|----------|
 |1|musical bot should less weighted|
 |2|the price of musical should be less|
 |3|it should be available in 2months|
