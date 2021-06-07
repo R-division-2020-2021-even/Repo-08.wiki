@@ -1,1 +1,2 @@
 # IDENTIFYING FUNCTIONS
+![FUNCTIONS](https://ibb.co/8c3ZhkM)
