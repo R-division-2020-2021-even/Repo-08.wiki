@@ -1,5 +1,5 @@
 # MORPHOLOGICAL CHART AND MEANS USED IN CONCEPT
-![MORPHOLOGICAL CHART](https://xp.io/storage/RU0VtWP.jpg)
+![morphological](https://xp.io/storage/T86hBRu.png)
 ## MEANS USED IN CONCEPT
-![MEANS](https://xp.io/storage/RU5ZUZ3.jpg)
-![](https://xp.io/storage/RTYu0MU.jpg)
+![means](https://xp.io/storage/T89LijK.png)
+![](https://xp.io/storage/T8dE7bp.png)
