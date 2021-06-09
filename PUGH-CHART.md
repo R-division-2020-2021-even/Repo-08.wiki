@@ -1,2 +1,2 @@
 # pugh chart
-![](https://xp.io/storage/TQlt49N.png)
+![](https://xp.io/storage/Uuxg4Gm.png)
