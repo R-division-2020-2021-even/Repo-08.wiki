@@ -30,27 +30,27 @@
 |SI NO|OBJECTIVES|
 |-----|----------|
 |1|machine should have some safety measures|
-|2|machine should have some safety measures|
-|3|it should be user friendly and automatic|
-|4|It should not sharp edges and toxic material|
-|5|machine should be portable|
+|2|It should be user friendly and automatic|
+|3|It should not sharp edges and toxic material|
+|4|machine should be portable|
 
 #PROBLEM DEFINATION 1.4 CONSTRAINTS
 |SI NO|CONSTRAINTS|
 |------|----------|
-|1|musical bot should less weighted|
-|2|the price of musical should be less|
-|3|it should be available in 2months|
-|4|it should have three to four tunes|
-|5|the machine should work for 1hour
+|1|Musical bot should less than 5kg|
+|2|The price of musical should be between 3000-5000|
+|3|It should be available in 2months|
+|4|It should have three to four tunes|
+|5|The machine should work for 1hour
 
 # PROBLEM DEFINATION 1.5 FUNCTIONS
 |SI NO|FUNCTIONS|
 |-----|---------|
-|1|it should work on both electricity and battery|
-|2|the rhythms should be as per user wish|
-|3|by placing dancing doll and led lights|
-|4|the user should be able to increase or decrease volume|
+|1|It should work on both electricity|
+|2|The rhythms should be as per user wish|
+|3|By placing dancing doll and led lights|
+|4|The user should be able to increase or decrease volume|
+|5|It should be attractive
  
 
 
