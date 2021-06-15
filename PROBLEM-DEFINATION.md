@@ -1,4 +1,4 @@
-#PROBLRM DEFINATION
+#PROBLEM DEFINITION
 |SI.NO|QUESTIONS|ANSWERS|OBJECTIVES|CONSTRAINTS|FUNCTIONS|
 |-----|---------|--------|---------|-----------|---------|
 |1|Which musical instrument do you want to be played|Bongo Drum sets|Y		
