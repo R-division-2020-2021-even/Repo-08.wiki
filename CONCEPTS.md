@@ -1,7 +1,7 @@
 # SONIA
 ![](https://xp.io/storage/130QXtZX.jpg)
 # SHIVALEELA
-![](https://xp.io/storage/130tLH4Q.jpg)
+![](https://xp.io/storage/13Benc1m.jpg)
 # SUPREETH
 ![](https://xp.io/storage/130EjuBt.jpg)
 # ABHISHEK
