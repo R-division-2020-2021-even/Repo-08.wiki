@@ -3,7 +3,7 @@
 |-----|---------|--------|---------|-----------|---------|
 |1|Which musical instrument do you want to be played|Bongo Drum sets|Y		
 |2|should the rhythms be pre recorded or as per users wish|	WE want the user to be able to select the tunes to be played|||			  Y|
-|3|how much should be the weight of the musical bot|	Less than 5KG. But we want the bot to be portable||		Y
+|3|how much should be the weight of the musical bot|	Less than 5KG. ||		Y
 |4|should the stick made up of fibre,wood,or aluminium|	wood or fibre||		Y
 |5|	whether it should run on battery or constant electricity supply|	battery	|||		Y
 |6|	in what ways can we make it exciting for children|	by placing dancing doll and LED lights|||			Y
@@ -25,7 +25,7 @@
 |2|	Material of the drums|	they are made up of wood, and consists of metal hardware|
 |3|	Weight of the drum|	less than 3kg|
 |4|	materials to be used|	wood ,fibre, aluminium	|
-|5|	Cost of drum set|	450-600|
+|5|	Cost of drum set|	450-600rs|
 # PROBLEM DEFINATION 1.3 OBJECTIVES
 |SI NO|OBJECTIVES|
 |-----|----------|
@@ -38,8 +38,8 @@
 |SI NO|CONSTRAINTS|
 |------|----------|
 |1|Musical bot should less than 5kg|
-|2|The price of musical should be between 3000-5000|
-|3|It should be available in 2months|
+|2|The price of musical should be between 3000-5000rs|
+|3|It should be available in 3 months|
 |4|It should have three to four tunes|
 |5|The machine should work for 1hour
 
