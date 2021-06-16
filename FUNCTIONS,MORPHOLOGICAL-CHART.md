@@ -23,12 +23,12 @@
 # MORPHOLOGICAL CHART
 |Sub functions|means 1|means 2|means 3|means 4|
 |-------------|-------|-------|-------|-------|
-|sense the drum|infrared sensor|proximity sensor|photoelectric sensor|Ultrasonic Sensors|
-|hold the sticks|mechanical hands| Electronic signal generated clamps|Robotic arm stick|Hydraulic Arm Stick|
-|varying the speed|electronic speed controller|Gears|Motor controllers|PWM Controllers|
-|display of tune options|strobe tuner|Pre embedded tunes|Mannual Switch|Voice Sensored|
+|sense the drum|infrared sensor ![](https://images-na.ssl-images-amazon.com/images/I/61gbfMxD%2BrL._SL1000_.jpg)|proximity sensor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaSaDTnH--3oAC9gvn3jjjqzlVJLf-JhT2akph2PUb2g7Ti-eb73aQrkQgRk4DLAwFgflGtrjZ9phN7w&usqp=CAU)|photoelectric sensor![](https://5.imimg.com/data5/XW/CH/MY-1526253/photoelectric-sensors-500x500.jpg)|Ultrasonic Sensors![](https://5.imimg.com/data5/BS/PN/MY-66278010/hc-sr04-ultrasonic-sensor-module-500x500.jpg)|
+|hold the sticks|mechanical hands![](https://64.media.tumblr.com/b3e3da3f189247e033d3cd6ea7d5168c/tumblr_o8maylDeJc1v4e27lo3_500.jpg)| Electronic signal generated clamps![](https://hw.menardc.com/main/items/media/CTTTO001/ProductXLarge/244-5676.jpg)|Robotic arm stick![](https://images-na.ssl-images-amazon.com/images/I/61B9OYgejML._SL1050_.jpg)|Hydraulic Arm Stick![](https://i.pinimg.com/originals/e5/72/12/e57212e3e82684d9fe3303a6acb9603d.jpg)|
+|varying the speed|electronic speed controller![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/ESC_35A.jpg/220px-ESC_35A.jpg)|Gears![](https://cdn.hswstatic.com/gif/gear-spur.jpg)|Motor controllers![](https://5.imimg.com/data5/TestImages/YP/UO/YO/SELLER-432803/motor-controllers-500x500.jpeg)|PWM Controllers![](https://opencircuit.shop/resources/content/f328e41ccb466/crop/900-600/PWM-controller-12V-40V-10A.jpg)|
+|display of tune options|strobe tuner![](https://images-na.ssl-images-amazon.com/images/I/81Kx2KAS6zL._SX355_.jpg)|Pre embedded tunes![](https://www.digikey.com/-/media/Images/Article%20Library/TechZone%20Articles/2019/November/How%20to%20Efficiently%20Decode%20and%20Play%20Audio%20Files%20in%20Embedded%20Systems/article-2019november-how-to-efficiently-fig2.jpg?ts=7a509fea-d0ad-47f5-a91b-0b43a40fb45f&la=en-US)|Mannual Switch![](https://img.directindustry.com/images_di/photo-mg/66420-14491595.jpg)|Voice Sensored![](https://images-eu.ssl-images-amazon.com/images/I/513p-rBuKqL._SY445_SX342_QL70_ML2_.jpg)|
 |Wireless Connectivity|Bluetooth|LAN(WiFi)|Mobile Hotspot|
-|Input the options|Remote controlled|Sensored|By giving access to smartphone application|Buttons In the Bot|
+|Input the options|Remote controlled![](https://www.sony-asia.com/image/3ac083b8a65fdf096cb28dad00b5c33b?fmt=png-alpha&resMode=bisharp&wid=384)|Sensored|By giving access to smartphone application|Buttons In the Bot|
 |Body For Support|Aluminium|Plastic|Fiber|wooden|
 
 # MEANS OF THE CONCEPT					
