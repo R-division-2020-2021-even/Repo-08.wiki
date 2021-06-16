@@ -1,7 +1,38 @@
 # PUGH CHART
-![](https://xp.io/storage/13Bvcm9A.png)
-# FUNCTION CLUSTRING
-![](https://xp.io/storage/13BCwmy0.png)
-# JUSTIFICATION
-![](https://xp.io/storage/13BFRa6U.png)
-
+## weights of objectives
+|Objectives|Weights|
+|----------|-------|
+|Safety of the musical bot|9|
+|user friendly|7|
+|should be attaractive|6|
+|portability of the musical bot|7|
+						
+|Design Objectives|Weights|Design 1(Abhishek)|Design 2(sonia)|Design 3(Supreet)|Design 4(Shivaleela)|
+|-----------------|------------|--------------|--------------|-----------------|---------------------|
+|Safety of the musical bot|	9|	+|	+|	Datum|	++|
+|User Friendly|	7|	+|	-|	Datum|	-|
+|play bongodrums|	7|	+|	+|	Datum|	+|
+|should be attaractive|	6|	+|	+|	Datum|	++|
+|portability of musical bot|	7|	-|	-|	Datum|	+|
+Score(+)||		27|	20||		42|
+Score (-)||		7|	14||		7|
+Total||		20|	6|	0|	35|
+# JUSTIFICTAION FOR SCORES GIVEN
+|Design No|Objective|Score Allocated|Justification for the Score|
+|---------|---------|---------------|---------------------------|
+|1|Safety of musical bot|+|There are no toxic material, that can harm children|
+||User friendly|+|The repair of mechanical hands is not that easy, but doable|
+||Should be attractive|+|The Doll and the LED lightings make it attractive|
+||Portability|	-|The bot size is a bit big and hence not portable over large distances|
+|2|Safety of musical bot|+|The products used do not cause any harm to the children|
+||User friendly	|-|The gears used in it make it difficult for repair and maintanance|
+||Should be attractive|	+|The Doll and the LED lightings make it attractive|
+||Portability|-	|Slightly cautious to carry to different places and it is sensitive|
+|3|Safety of musical bot|Datum|	
+||User friendly|Datum|	
+||Should be attractive|Datum|	
+||Portability|	Datum|	
+|4|Safety of musical bot|++|Robotic Arms are the absolute safety Products in the market|
+||User friendly|	-|They are more utility based and can be used easily,by people|
+||Should be attractive|	++|The doll and LED lights make it attractive|
+||Portability|	+|its cost is a bit high as compared to others|
