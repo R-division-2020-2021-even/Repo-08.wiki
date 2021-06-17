@@ -29,6 +29,7 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 |4|	materials to be used|	wood ,fibre, aluminium	|
 |5|	Cost of drum set|	450-600rs|
 # PROBLEM DEFINATION 1.3 OBJECTIVES
+Design a musical bot which should  have some safety measures.and it should be user friendly and automatic.the bot should not have sharp edges and toxic material.musical bot should be portable
 |SI NO|OBJECTIVES|
 |-----|----------|
 |1|machine should have some safety measures|
@@ -36,7 +37,8 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 |3|It should not sharp edges and toxic material|
 |4|machine should be portable|
 
-#PROBLEM DEFINATION 1.4 CONSTRAINTS
+# PROBLEM DEFINATION 1.4 CONSTRAINTS
+The musical bot designed should be less than 5kg.the musical bot should be built within the price of 3000-5000rs.and it should be available in three months.it should three to four tunes.it should be able to work for 1hour
 |SI NO|CONSTRAINTS|
 |------|----------|
 |1|Musical bot should less than 5kg|
@@ -46,6 +48,7 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 |5|The machine should work for 1hour
 
 # PROBLEM DEFINATION 1.5 FUNCTIONS
+The musical bot designed will work on electricity.and be able to play rhythms as per users wish.the user should be able to increase or decrease volume.and it should be attaractive for users
 |SI NO|FUNCTIONS|
 |-----|---------|
 |1|It should work on both electricity|
