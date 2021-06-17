@@ -11,7 +11,6 @@
 |-----------------|------------|--------------|--------------|-----------------|---------------------|
 |Safety of the musical bot|	9|	+|	+|	Datum|	++|
 |User Friendly|	7|	+|	-|	Datum|	-|
-|play bongodrums|	7|	+|	+|	Datum|	+|
 |should be attaractive|	6|	+|	+|	Datum|	++|
 |portability of musical bot|	7|	-|	-|	Datum|	+|
 Score(+)||		27|	20||		42|
@@ -36,3 +35,22 @@ Total||		20|	6|	0|	35|
 ||User friendly|	-|They are more utility based and can be used easily,by people|
 ||Should be attractive|	++|The doll and LED lights make it attractive|
 ||Portability|	+|its cost is a bit high as compared to others|
+
+# FUNCTION CLUSTERING
+|play bongo drums|User Interaction|Dancing Doll|plays different tunes|
+|----------------|----------------|------------|---------------------|
+|positioning of sticks|		display tune options|		Attach the spring doll|		display tune options|
+|hold the sticks|		input of options|		Move the doll as per the music|		read the tunes|
+|Strike the Drums|		Auto on/off System|	|		select the tunes|
+|Body For Support|	Varying the speed of Sticks|				
+||auto on/off system|	
+# SUBSYSTEMS
+|SL. No.|	Subsystem|
+|-------|----------------|
+|1|	Play Bongo Drums|
+|2|	User Intreaction|
+|3|	Dancing Doll|
+|4|	plays different tunes|					
+						
+						
+						
