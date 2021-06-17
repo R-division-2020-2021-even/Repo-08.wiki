@@ -50,7 +50,25 @@ Total||		20|	6|	0|	35|
 |1|	Play Bongo Drums|
 |2|	User Intreaction|
 |3|	Dancing Doll|
-|4|	plays different tunes|					
+|4|	plays different tunes|	
+# INTERACTION DETAILS
+|Subsystem 1|	Subsystem 2|	Subsystem 3|	Subsystem 4|
+|-----------|--------------|---------------|----------------|
+|Energy| 			
+|Data |			
+|Material|
+|Subsystem 2|	Subsystem 2|	Subsystem 3|	Subsystem 4|
+|Energy| 			
+|Data |			
+|Material|
+|Subsystem 3|	Subsystem 1|	Subsystem 3|	Subsystem 4|
+|Energy| 			
+|Data |			
+|Material|
+|Subsystem 4|	Subsystem 1|	Subsystem 2|	Subsystem 3|
+|Energy| 			
+|Data |			
+|Material|										
 						
 						
 						
