@@ -59,15 +59,15 @@ Total||		20|	6|	0|	35|
 |Material|
 |Subsystem 2|	Subsystem 1|	Subsystem 3|	Subsystem 4|
 |Energy| 			
-|Data |			
+|Data |	yes|	yes|yes|	
 |Material|
 |Subsystem 3|	Subsystem 1|	Subsystem 2|	Subsystem 4|
 |Energy| 			
-|Data |			
+|Data |yes	|	yes|yes|	
 |Material|
 |Subsystem 4|	Subsystem 1|	Subsystem 2|	Subsystem 3|
 |Energy| 			
-|Data |			
+|Data |	yes|yes|yes|		
 |Material|										
 						
 						
