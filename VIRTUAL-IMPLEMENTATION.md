@@ -44,7 +44,7 @@ In Our Model There Is No Force Applied Due To Which The Torque Is Negligible
 |10|Lock washers |	Stainless steel|0.635cm|2|
 |11|	Simpson strong ties|	                       -|	LSTA9|	2|
 |12|	Large hose clamps| 	Stainless steel|SAE #20|	2|
-|13|	DC Power drill motor| 	                    |  -	 12 volt|	2|
+|13|	DC Power drill motor| 	                    |  -	 12V|	2|
 |14|	Screw eyes|	Steel	|	|4|
 |15|	AA BATTERIES|	         -|	 6 Volt |	2|
 |16|	Female push connectors|	Steel |	 -|	4|
