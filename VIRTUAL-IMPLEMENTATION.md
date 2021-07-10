@@ -1,3 +1,5 @@
+# BONGO DRUMS 
+![](https://www.instrumentinsider.com/wp-content/uploads/2017/11/Bongo-Drums-history.png)
 # 3D MODELING ASSEMBLY
 ![](https://xp.io/storage/1FPbgG0t.png)
 ## PARTS
