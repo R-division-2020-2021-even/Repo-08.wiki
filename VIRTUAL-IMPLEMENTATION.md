@@ -46,7 +46,7 @@ In Our Model There Is No Force Applied Due To Which The Torque Is Negligible
 |12|	Large hose clamps| 	Stainless steel|SAE #20|	2|
 |13|	DC Power drill motor| 	                    |  -	 12 volt|	2|
 |14|	Screw eyes|	Steel	|	|4|
-|15|	Lantern Batteries|	         -|	 6 Volt |	2|
+|15|	AA BATTERIES|	         -|	 6 Volt |	2|
 |16|	Female push connectors|	Steel |	 -|	4|
 |17|	Shoes laces|	         -  |	        -  |	1|
 |18|	Arduino Uno|	         -	|        - |	1|
@@ -56,6 +56,7 @@ In Our Model There Is No Force Applied Due To Which The Torque Is Negligible
 |22|	Diodes|	          -	|N4004	|2|
 |23|	Gauge solid core wire|	           -|	22 awg||	
 |24|	PVC	       |    -	|0.635cm,12.7cm long|	1|
+|25|NEOPIXEL LED|-|-|1|
 
  
 
